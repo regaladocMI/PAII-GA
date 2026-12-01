@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reiner Alexander Regalado Cabrera | Perfil Profesional</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    :root {
+      --brand: #5fc6ba;
+      --brand-dark: #0f3152;
+      --accent: #ff7a59;
+      --soft: #f6f7f2;
+      --text: #26415a;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #48586a;
+      background: #ffffff;
+      line-height: 1.7;
+    }
+    .navbar { background: rgba(255,255,255,.95) !important; backdrop-filter: blur(8px); }
+    .section-title, .hero-title { color: var(--brand-dark); font-weight: 800; }
+    .navbar-nav .nav-item { flex: 1; }
+    .navbar-nav .nav-link {
+      padding: .65rem 1rem;
+      border-radius: 12px;
+      background: #eefaf8;
+      color: var(--brand-dark);
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-align: center;
+    }
+    .navbar-nav .nav-link:hover, .navbar-nav .nav-link:focus-visible {
+      background: #cceee9;
+      color: var(--brand-dark);
+    }
+    .hero {
+      background: linear-gradient(90deg, #78d0c7 0%, #7ad1c7 56%, #eefaf8 56%, #eefaf8 100%);
+      padding: 120px 0 80px;
+      overflow: hidden;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .12rem;
+      font-size: .85rem;
+      font-weight: 700;
+      color: #fff;
+      background: rgba(15,49,82,.18);
+      display: inline-block;
+      padding: .4rem .8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    .hero-title { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.08; }
+    .hero p.lead { max-width: 540px; color: #eaf8f6; font-weight: 400; }
+    .hero-text-wrap { color: white; }
+    .hero .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      padding: .85rem 1.5rem;
+      font-weight: 700;
+    }
+    .hero .btn-outline-light { padding: .85rem 1.5rem; font-weight: 700; }
+    .hero-card {
+      background: transparent;
+      text-align: center;
+      position: relative;
+    }
+    .profile-photo {
+      width: min(100%, 350px);
+      aspect-ratio: 1/1.08;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 32px;
+      box-shadow: 0 18px 45px rgba(15,49,82,.18);
+      background: white;
+      padding: .7rem;
+      border: 4px solid rgba(255,255,255,.65);
+    }
+    .floating-badge {
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      border-radius: 16px;
+      padding: .65rem 1rem;
+      box-shadow: 0 10px 24px rgba(15,49,82,.12);
+      font-weight: 700;
+      color: var(--brand-dark);
+    }
+    .section-pad { padding: 85px 0; }
+    .section-muted { background: var(--soft); }
+    .section-title { font-size: clamp(1.75rem, 3vw, 2.6rem); margin-bottom: .75rem; }
+    .section-subtitle { max-width: 720px; margin: 0 auto 3rem; color: #6d7a87; }
+    .icon-circle {
+      width: 62px; height: 62px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: rgba(95,198,186,.16); color: var(--accent); font-size: 1.35rem;
+      margin-bottom: 1rem;
+    }
+    .feature-card, .skill-card, .project-card, .contact-card {
+      border: none;
+      border-radius: 22px;
+      box-shadow: 0 10px 30px rgba(20,49,77,.08);
+      height: 100%;
+    }
+    .feature-card .card-body, .skill-card .card-body, .project-card .card-body, .contact-card .card-body { padding: 2rem; }
+    .skill-tag { background: rgba(95,198,186,.18); color: var(--brand-dark); font-weight: 700; }
+    .progress { height: 10px; background: #e9eef2; border-radius: 999px; }
+    .progress-bar { background: linear-gradient(90deg, var(--brand), var(--brand-dark)); }
+    .project-photo { display: block; width: 100%; border-radius: 24px; }
+    .interest-badge {
+      display: inline-flex; align-items: center; gap: .5rem;
+      padding: .8rem 1rem; border-radius: 999px; background: white; box-shadow: 0 8px 22px rgba(20,49,77,.08);
+      margin: .4rem;
+      font-weight: 600;
+    }
+    .contact-list a { color: var(--brand-dark); text-decoration: none; }
+    .contact-list a:hover { color: var(--accent); }
+    footer { background: var(--brand-dark); color: rgba(255,255,255,.85); }
+    footer a { color: white; text-decoration: none; }
+    @media (max-width: 991.98px) {
+      .hero { background: linear-gradient(180deg, #78d0c7 0%, #78d0c7 62%, #eefaf8 62%, #eefaf8 100%); text-align: center; }
+      .hero p.lead { margin-inline: auto; }
+      .hero-actions { justify-content: center !important; }
+      .floating-badge { position: static; transform: none; margin-top: 1rem; display: inline-block; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+  <div class="container">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar navegación">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+      <ul class="navbar-nav w-100 gap-2 mt-2 mt-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+        <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proyecto">Proyecto</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6 hero-text-wrap">
+        <span class="eyebrow">Perfil profesional</span>
+        <h1 class="hero-title mb-3">Reiner Alexander<br>Regalado Cabrera</h1>
+        <p class="lead mb-4">Estudiante de Ingeniería de Sistemas de la Universidad Nacional de Cajamarca, con interés en <strong>ciencia de datos</strong> e <strong>inteligencia artificial</strong>. Me encuentro en el <strong>V ciclo</strong> y fortaleciendo mi perfil como desarrollador junior.</p>
+        <div class="d-flex flex-wrap gap-3 hero-actions">
+          <a href="#proyecto" class="btn btn-primary btn-lg">Ver proyecto</a>
+          <a href="#contacto" class="btn btn-outline-light btn-lg">Contáctame</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-card">
+          <img class="profile-photo img-fluid" src="img/perfil.webp" alt="Fotografía de perfil de Reiner Alexander Regalado Cabrera">
+          <div class="floating-badge">
+            <i class="bi bi-stars me-2"></i>Profesional en Data Science
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section-pad" id="sobre-mi">
+  <div class="container text-center">
+    <span class="text-uppercase fw-bold text-secondary small">Sobre mí</span>
+    <h2 class="section-title">Construyo soluciones con enfoque tecnológico</h2>
+    <p class="section-subtitle">Mi objetivo es seguir creciendo en el desarrollo de software y el análisis de datos. Me motiva aplicar la programación para resolver problemas reales y diseñar herramientas útiles para las personas y las organizaciones.</p>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <div class="card feature-card">
+          <div class="card-body">
+            <div class="icon-circle mx-auto"><i class="bi bi-mortarboard"></i></div>
+            <h5 class="fw-bold text-dark">Formación académica</h5>
+            <p class="mb-0">Estudiante de Ingeniería de Sistemas en la Universidad Nacional de Cajamarca, actualmente cursando el V ciclo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card">
+          <div class="card-body">
+            <div class="icon-circle mx-auto"><i class="bi bi-code-slash"></i></div>
+            <h5 class="fw-bold text-dark">Perfil junior</h5>
+            <p class="mb-0">Cuento con base en Python, Java y tecnologías web. Busco seguir mejorando mis habilidades técnicas y de trabajo en equipo.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card">
+          <div class="card-body">
+            <div class="icon-circle mx-auto"><i class="bi bi-bar-chart-line"></i></div>
+            <h5 class="fw-bold text-dark">Áreas de interés</h5>
+            <p class="mb-0">Me interesan la ciencia de datos y la inteligencia artificial, especialmente el análisis con Python y la toma de decisiones basada en datos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad section-muted" id="habilidades">
+  <div class="container">
+    <div class="text-center">
+      <span class="text-uppercase fw-bold text-secondary small">Habilidades</span>
+      <h2 class="section-title">Conocimientos y tecnologías</h2>
+      <p class="section-subtitle">Estos son algunos lenguajes, herramientas y librerías que he venido desarrollando durante mi formación universitaria.</p>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-6">
+        <div class="card skill-card">
+          <div class="card-body">
+            <h5 class="fw-bold mb-4 text-dark">Nivel de dominio</h5>
+
+            <div class="mb-4">
+              <div class="d-flex justify-content-between"><span class="fw-semibold">Python</span><span>Intermedio</span></div>
+              <div class="progress mt-2"><div class="progress-bar" style="width: 78%"></div></div>
+            </div>
+
+            <div class="mb-4">
+              <div class="d-flex justify-content-between"><span class="fw-semibold">Java</span><span>Intermedio</span></div>
+              <div class="progress mt-2"><div class="progress-bar" style="width: 72%"></div></div>
+            </div>
+
+            <div class="mb-4">
+              <div class="d-flex justify-content-between"><span class="fw-semibold">HTML y CSS</span><span>Básico</span></div>
+              <div class="progress mt-2"><div class="progress-bar" style="width: 58%"></div></div>
+            </div>
+
+            <div>
+              <div class="d-flex justify-content-between"><span class="fw-semibold">Git y GitHub</span><span>Básico</span></div>
+              <div class="progress mt-2"><div class="progress-bar" style="width: 50%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card skill-card">
+          <div class="card-body">
+            <h5 class="fw-bold mb-4 text-dark">Stack y herramientas</h5>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="badge rounded-pill skill-tag px-3 py-2">Pandas</span>
+              <span class="badge rounded-pill skill-tag px-3 py-2">NumPy</span>
+              <span class="badge rounded-pill skill-tag px-3 py-2">Matplotlib</span>
+              <span class="badge rounded-pill skill-tag px-3 py-2">Python</span>
+              <span class="badge rounded-pill skill-tag px-3 py-2">Java</span>
+              <span class="badge rounded-pill skill-tag px-3 py-2">HTML</span>
+              <span class="badge rounded-pill skill-tag px-3 py-2">CSS</span>
+              <span class="badge rounded-pill skill-tag px-3 py-2">GitHub</span>
+            </div>
+            <div class="alert border-0" style="background: #e1f5ef; color: #20534b;">
+              <strong>Fortaleza destacada:</strong> análisis y manipulación de datos con Python, aplicando librerías para procesamiento, visualización y organización de información.
+            </div>
+            <p class="mb-0">Mi meta es integrar estas herramientas en proyectos académicos y profesionales orientados al análisis de datos y al desarrollo de software.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="proyecto">
+  <div class="container">
+    <div class="text-center">
+      <span class="text-uppercase fw-bold text-secondary small">Proyecto destacado</span>
+      <h2 class="section-title">Aplicación de escritorio para un hotel</h2>
+      <p class="section-subtitle">Uno de mis trabajos más importantes ha sido el desarrollo de una aplicación de escritorio orientada a apoyar la gestión operativa de un hotel.</p>
+    </div>
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <img class="project-photo img-fluid" src="img/hotel.webp" alt="Imagen del proyecto de hotel">
+      </div>
+      <div class="col-lg-6">
+        <div class="card project-card">
+          <div class="card-body">
+            <h4 class="fw-bold text-dark mb-3">Descripción del proyecto</h4>
+            <p>Desarrollé una aplicación de escritorio para un hotel con el objetivo de organizar procesos y mejorar la atención a los usuarios. Este proyecto me permitió aplicar lógica de programación, estructura de interfaces y solución de problemas reales.</p>
+            <ul class="list-group list-group-flush mb-4">
+              <li class="list-group-item px-0"><i class="bi bi-check-circle-fill text-success me-2"></i>Enfoque en la gestión de información y organización de procesos.</li>
+              <li class="list-group-item px-0"><i class="bi bi-check-circle-fill text-success me-2"></i>Aplicación de habilidades de programación y diseño funcional.</li>
+              <li class="list-group-item px-0"><i class="bi bi-check-circle-fill text-success me-2"></i>Experiencia útil para fortalecer mi perfil como desarrollador junior.</li>
+            </ul>
+            <a href="#contacto" class="btn btn-primary" style="background: var(--brand-dark); border-color: var(--brand-dark);">Más información</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad section-muted">
+  <div class="container text-center">
+    <span class="text-uppercase fw-bold text-secondary small">Intereses profesionales</span>
+    <h2 class="section-title">Líneas que quiero seguir desarrollando</h2>
+    <p class="section-subtitle">Busco continuar formándome en áreas con alto impacto tecnológico y analítico.</p>
+    <div>
+      <span class="interest-badge"><i class="bi bi-robot text-primary"></i>Inteligencia artificial</span>
+      <span class="interest-badge"><i class="bi bi-graph-up-arrow text-success"></i>Ciencia de datos</span>
+      <span class="interest-badge"><i class="bi bi-database text-warning"></i>Análisis de datos</span>
+      <span class="interest-badge"><i class="bi bi-laptop text-danger"></i>Desarrollo de software</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="contacto">
+  <div class="container">
+    <div class="text-center">
+      <span class="text-uppercase fw-bold text-secondary small">Contacto</span>
+      <h2 class="section-title">Sigamos en comunicación</h2>
+      <p class="section-subtitle">Esta landing page ha sido desarrollada como trabajo académico para el curso de Programación Aplicada, respetando el uso de datos no sensibles.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-8">
+        <div class="card contact-card">
+          <div class="card-body">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <h5 class="fw-bold text-dark mb-3">Datos profesionales</h5>
+                <ul class="list-unstyled contact-list mb-0">
+                  <li class="mb-3"><i class="bi bi-envelope-fill me-2 text-danger"></i><a href="mailto:rregaladoc_24_2@unc.edu.pe">rregaladoc_24_2@unc.edu.pe</a></li>
+                  <li class="mb-3"><i class="bi bi-building me-2 text-primary"></i>Universidad Nacional de Cajamarca</li>
+                  <li class="mb-3"><i class="bi bi-award-fill me-2 text-warning"></i>Estudiante de Ingeniería de Sistemas</li>
+                  <li class="mb-3"><i class="bi bi-link-45deg me-2 text-success"></i><a href="https://www.linkedin.com/in/reiner-regalado-dev" target="_blank">linkedin.com/in/reiner-regalado-dev</a></li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <h5 class="fw-bold text-dark mb-3">Objetivo profesional</h5>
+                <p>Deseo integrarme a proyectos donde pueda aportar con mis conocimientos en programación, análisis de datos y mejora continua, mientras continúo creciendo en el campo de la inteligencia artificial.</p>
+                <a href="#inicio" class="btn btn-outline-dark rounded-pill px-4">Volver al inicio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <p class="mb-0">© 2026 Reiner Alexander Regalado Cabrera · Landing page profesional con Bootstrap 5</p>
+    <p class="mb-0">Programación Aplicada II · Diseño responsivo</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
